@@ -1,0 +1,7 @@
+Dec 19 16:19:09 DESKTOP-51P50DJ systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 19 16:19:09 DESKTOP-51P50DJ systemd[1]: nginx.service: Deactivated successfully.
+Dec 19 16:19:09 DESKTOP-51P50DJ systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 19 16:19:09 DESKTOP-51P50DJ systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 19 16:19:09 DESKTOP-51P50DJ systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [19/Dec/2026:16:20:15 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.5.0"
+::1 - - [19/Dec/2026:16:20:16 +0300] "GET / HTTP/1.1" 200 520 "-" "curl/8.23.0"
