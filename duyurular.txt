@@ -1,0 +1,4 @@
+4 Aralık: Linux komut satırı ve dosya izinleri atölyesi, B Blok 204
+11 Aralık: Git ve GitHub ile sürüm kontrolü semineri, Konferans Salonu
+18 Aralık: Dönem sonu proje paylaşım buluşması, B Blok 102
+22 Aralık: Ağ temelleri ve Nginx uygulama oturumu, B Blok 204
